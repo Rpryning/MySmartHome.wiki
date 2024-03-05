@@ -1,0 +1,1 @@
+Nas server is a Synology NAS DS1019+
