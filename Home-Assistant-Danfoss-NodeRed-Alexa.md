@@ -1,0 +1,1 @@
+If it is not workin, then it is likely that Nodered Palettes needs to be updated
